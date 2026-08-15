@@ -1,0 +1,5 @@
+webpage link :- https://grafana.com/docs/k6/latest/set-up/install-k6/
+
+RESOURCE :- 
+repo of webpage to test - https://github.com/grafana/quickpizza
+webpage to test - https://quickpizza.grafana.com/
